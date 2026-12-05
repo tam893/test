@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!-- ページの種類の宣言(HTML5) -->
+<html lang="ja">
+<head>
+<!-- 文字コード:日本語が文字化けしないよう UTF-8 を指定 -->
+<meta charset="UTF-8">
+<!-- ブラウザのタブに表示されるページ名 -->
+<title>ここにページ名 | ここにサイト名</title>
+<!-- 見た目(色・余白・文字サイズ)はすべて style.css にまとめてある -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- photos.html:メニュー4の一覧ページ(分類+リンク) -->
+
+<!-- ===== 全体レイアウト:左にメニュー、右に本文の2列(表を使った昔ながらの作り方) ===== -->
+<table class="layout">
+<tr>
+
+  <!-- ===== 左メニュー(全ページ共通)=====
+       名前やリンク先を変えるときは、全ページの同じ場所を同じ内容に書き換えること。
+       ● の色(font color)は項目ごとの目印、リンク先は href で指定する -->
+       <td class="menu">
+        <ul class="nav">
+          <li><font color="#333333">&#9679;</font> <a href="index.html">トップ</a></li>
+          <li><font color="#00cc00">&#9679;</font> <a href="works.html">映画出演</a></li>
+          <li><font color="#00ffff">&#9679;</font> <a href="tv.html">ドラマ出演</a></li>
+          <li><font color="#0099ff">&#9679;</font> <a href="stage.html">舞台出演</a></li>
+          <li><font color="#0000ff">&#9679;</font> <a href="photos.html">写真集</a></li>
+          <li><font color="#3333aa">&#9679;</font> <a href="books.html">出版本</a></li>
+          <li><font color="#cc00cc">&#9679;</font> <a href="admin.html">管理者</a></li>
+          <li><font color="#ff0000">&#9679;</font> <a href="english.html">English</a></li>
+        </ul>
+      </td>
+
+  <!-- ===== 右本文(メニュー4の一覧ページ(分類+リンク)) ===== -->
+  <td class="main" align="center">
+
+    <!-- ページ名と区切り線 -->
+    <h2 class="page-title">ここにページ名</h2>
+    <hr class="sep">
+    <br>
+
+    <!-- 一覧表(2列:分類 / リンク付きタイトル)。class="list cat" で分類列が細い幅になる -->
+    <table class="list cat">
+    <tr>
+      <td class="c1">分類A</td>
+      <td class="c2"><a href="#">「タイトル1」</a></td>
+    </tr>
+    <tr>
+      <td class="c1">分類A</td>
+      <td class="c2"><a href="#">「タイトル2」</a></td>
+    </tr>
+    <tr>
+      <td class="c1">分類B</td>
+      <td class="c2"><a href="#">タイトル3 「サブタイトル」</a></td>
+    </tr>
+    <tr>
+      <td class="c1">分類C</td>
+      <td class="c2"><a href="#">「タイトル4」</a></td>
+    </tr>
+    <tr>
+      <td class="c1">分類D</td>
+      <td class="c2"><a href="#">タイトル5</a></td>
+    </tr>
+    </table>
+
+    <br>
+    <!-- 区切り線(幅700px・中央寄せ) -->
+    <hr class="sep">
+    <!-- トップページへ戻るリンク -->
+    <p class="back"><a href="index.html">トップへ戻る</a></p>
+
+  </td>
+</tr>
+</table>
+
+</body>
+</html>

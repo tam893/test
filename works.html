@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- ページの種類の宣言(HTML5) -->
+<html lang="ja">
+<head>
+<!-- 文字コード:日本語が文字化けしないよう UTF-8 を指定 -->
+<meta charset="UTF-8">
+<!-- ブラウザのタブに表示されるページ名 -->
+<title>ここにページ名 | ここにサイト名</title>
+<!-- 見た目(色・余白・文字サイズ)はすべて style.css にまとめてある -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- works.html:メニュー1の一覧ページ(3列:日付/タイトル/備考) -->
+
+<!-- ===== 全体レイアウト:左にメニュー、右に本文の2列(表を使った昔ながらの作り方) ===== -->
+<table class="layout">
+<tr>
+
+  <!-- ===== 左メニュー(全ページ共通)=====
+       名前やリンク先を変えるときは、全ページの同じ場所を同じ内容に書き換えること。
+       ● の色(font color)は項目ごとの目印、リンク先は href で指定する -->
+       <td class="menu">
+        <ul class="nav">
+          <li><font color="#333333">&#9679;</font> <a href="index.html">トップ</a></li>
+          <li><font color="#00cc00">&#9679;</font> <a href="works.html">映画出演</a></li>
+          <li><font color="#00ffff">&#9679;</font> <a href="tv.html">ドラマ出演</a></li>
+          <li><font color="#0099ff">&#9679;</font> <a href="stage.html">舞台出演</a></li>
+          <li><font color="#0000ff">&#9679;</font> <a href="photos.html">写真集</a></li>
+          <li><font color="#3333aa">&#9679;</font> <a href="books.html">出版本</a></li>
+          <li><font color="#cc00cc">&#9679;</font> <a href="admin.html">管理者</a></li>
+          <li><font color="#ff0000">&#9679;</font> <a href="english.html">English</a></li>
+        </ul>
+      </td>
+
+  <!-- ===== 右本文(メニュー1の一覧ページ(3列:日付/タイトル/備考)) ===== -->
+  <td class="main" align="center">
+
+    <!-- ページ名 -->
+    <h2 class="page-title">ここにページ名</h2>
+
+    <!-- 実績・受賞歴などの箇条書き(不要なら、この表ごと削除してよい) -->
+    <table class="wide">
+    <tr>
+      <td class="text">
+        ・ここに実績や受賞歴を1行ずつ記入<br>
+        ・ここに実績や受賞歴を1行ずつ記入<br>
+        ・ここに実績や受賞歴を1行ずつ記入<br>
+      </td>
+    </tr>
+    </table>
+
+    <br>
+
+    <!-- 一覧表(3列:日付 / タイトル / 備考)。行を増やすときは <tr>〜</tr> をコピーする -->
+    <table class="list">
+    <tr>
+      <td class="c1">2026年12月5日公開</td>
+      <td class="c2">「<a href="#">タイトル1</a>」</td>
+      <td class="c3">ここに備考</td>
+    </tr>
+    <tr>
+      <td class="c1">2026年10月1日公開</td>
+      <td class="c2">「<a href="#">タイトル2</a>」</td>
+      <td class="c3">&nbsp;</td>
+    </tr>
+    <tr>
+      <td class="c1">2026年7月1日公開</td>
+      <td class="c2">「タイトル3」</td>
+      <td class="c3">ここに備考</td>
+    </tr>
+    <tr>
+      <td class="c1">2026年4月1日公開</td>
+      <td class="c2">「タイトル4」</td>
+      <td class="c3">&nbsp;</td>
+    </tr>
+    <tr>
+      <td class="c1">2026年1月1日公開</td>
+      <td class="c2">「タイトル5」</td>
+      <td class="c3">ここに備考</td>
+    </tr>
+    </table>
+
+    <br>
+    <!-- 区切り線(幅700px・中央寄せ) -->
+    <hr class="sep">
+    <!-- トップページへ戻るリンク -->
+    <p class="back"><a href="index.html">トップへ戻る</a></p>
+
+  </td>
+</tr>
+</table>
+
+</body>
+</html>

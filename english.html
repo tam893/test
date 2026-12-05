@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- ページの種類の宣言(HTML5)。英語ページなので lang は en -->
+<html lang="en">
+<head>
+<!-- 文字コード:UTF-8 -->
+<meta charset="UTF-8">
+<!-- ブラウザのタブに表示されるページ名 -->
+<title>田村一冴のホームページ</title>
+<!-- 見た目は style.css(他のページと共通) -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- english.html:英語ページ(左メニュー付き。本文は英語で、背景の透かしは他ページと共通) -->
+
+<!-- ===== 全体レイアウト:左にメニュー、右に本文の2列(他のページと同じ) ===== -->
+<table class="layout">
+<tr>
+
+  <!-- ===== 左メニュー(全ページ共通)=====
+       名前やリンク先を変えるときは、全ページの同じ場所を同じ内容に書き換えること。
+       ● の色(font color)は項目ごとの目印、リンク先は href で指定する -->
+       <td class="menu">
+        <ul class="nav">
+          <li><font color="#333333">&#9679;</font> <a href="index.html">トップ</a></li>
+          <li><font color="#00cc00">&#9679;</font> <a href="works.html">映画出演</a></li>
+          <li><font color="#00ffff">&#9679;</font> <a href="tv.html">ドラマ出演</a></li>
+          <li><font color="#0099ff">&#9679;</font> <a href="stage.html">舞台出演</a></li>
+          <li><font color="#0000ff">&#9679;</font> <a href="photos.html">写真集</a></li>
+          <li><font color="#3333aa">&#9679;</font> <a href="books.html">出版本</a></li>
+          <li><font color="#cc00cc">&#9679;</font> <a href="admin.html">管理者</a></li>
+          <li><font color="#ff0000">&#9679;</font> <a href="english.html">English</a></li>
+        </ul>
+      </td>
+
+  <!-- ===== 右本文(英語ページの中身) ===== -->
+  <td class="main" align="center">
+
+    <!-- サイト名 -->
+    <h1>Tamura Issa Official Website</h1>
+
+    <!-- 画像:photo.jpg を同じフォルダに置く -->
+    <p class="center"><img src="image/my_face.jpg" width="350" alt="Photo"></p>
+
+    <hr class="sep">
+
+    <!-- ===== Profile:左=項目名(class="k")、右=内容 の表 ===== -->
+    <p class="center"><strong>&middot; Profile</strong></p>
+    <table class="prof">
+    <tr><td class="k">Name:</td><td>Tamura Issa</td></tr>
+    <tr><td class="k">Date of Birth:</td><td>Month DD, YYYY</td></tr>
+    <tr><td class="k">Height:</td><td>175 cm</td></tr>
+    <tr><td class="k">Office:</td><td>Your Company Name</td></tr>
+    <tr><td class="k">Address:</td><td>Street Address<br>City, Postal Code, Country</td></tr>
+    <tr><td class="k">Phone:</td><td>+00-0-0000-0000</td></tr>
+    <tr><td class="k">E-mail:</td><td><a href="mailto:you@example.com">you@example.com</a></td></tr>
+    </table>
+
+    <hr class="sep">
+
+    <!-- ===== Awards:箇条書き(不要なら削除) ===== -->
+    <p class="center"><strong>&middot; Awards</strong></p>
+    <table class="wide">
+    <tr>
+      <td class="text">
+        &middot; Award name, Year &mdash; <a href="#">Title</a><br>
+        &middot; Award name, Year &mdash; <a href="#">Title</a><br>
+        &middot; Award name, Year &mdash; Title<br>
+      </td>
+    </tr>
+    </table>
+
+    <hr class="sep">
+
+    <!-- ===== Filmography:年の行(class="year")の下に作品行を並べる。class="list half" で2列を半分ずつにする ===== -->
+    <p class="center"><strong>&middot; Filmography</strong></p>
+    <table class="list half">
+    <tr>
+      <td class="c1"><b>English title</b></td>
+      <td class="c2"><b>Original title</b></td>
+    </tr>
+    <!-- colspan="2":2列ぶんを1つにつなげた年の見出し行 -->
+    <tr><td colspan="2" class="year">2026</td></tr>
+    <tr>
+      <td class="c1"><a href="#">Title A</a></td>
+      <td class="c2">ここに原題</td>
+    </tr>
+    <tr>
+      <td class="c1">Title B</td>
+      <td class="c2">ここに原題</td>
+    </tr>
+    <tr><td colspan="2" class="year">2025</td></tr>
+    <tr>
+      <td class="c1"><a href="#">Title C</a></td>
+      <td class="c2">ここに原題</td>
+    </tr>
+    <tr>
+      <td class="c1">Title D</td>
+      <td class="c2">ここに原題</td>
+    </tr>
+    <tr><td colspan="2" class="year">2024</td></tr>
+    <tr>
+      <td class="c1">Title E</td>
+      <td class="c2">ここに原題</td>
+    </tr>
+    </table>
+
+    <br>
+    <hr class="sep">
+    <!-- 日本語サイト(トップ)へ戻るリンクと、無関係であることの注意書き -->
+    <p class="back"><a href="index.html">Back to the Japanese site</a></p>
+    <p class="back"><small>This is an unofficial fan/parody site and is not affiliated with any person or organization.</small></p>
+
+  </td>
+</tr>
+</table>
+
+</body>
+</html>

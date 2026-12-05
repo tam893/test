@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- ページの種類の宣言(HTML5) -->
+<html lang="ja">
+<head>
+<!-- 文字コード:日本語が文字化けしないよう UTF-8 を指定 -->
+<meta charset="UTF-8">
+<!-- ブラウザのタブに表示されるページ名 -->
+<title>ここにプロフィールのページ名 | ここにサイト名</title>
+<!-- 見た目(色・余白・文字サイズ)はすべて style.css にまとめてある -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- profile.html:プロフィールページ(トップの「プロフィール」リンクから開く。左メニューには載せない) -->
+
+<!-- ===== 全体レイアウト:左にメニュー、右に本文の2列(表を使った昔ながらの作り方) ===== -->
+<table class="layout">
+<tr>
+
+  <!-- ===== 左メニュー(全ページ共通)=====
+       名前やリンク先を変えるときは、全ページの同じ場所を同じ内容に書き換えること。
+       ● の色(font color)は項目ごとの目印、リンク先は href で指定する -->
+       <td class="menu">
+        <ul class="nav">
+          <li><font color="#333333">&#9679;</font> <a href="index.html">トップ</a></li>
+          <li><font color="#00cc00">&#9679;</font> <a href="works.html">映画出演</a></li>
+          <li><font color="#00ffff">&#9679;</font> <a href="tv.html">ドラマ出演</a></li>
+          <li><font color="#0099ff">&#9679;</font> <a href="stage.html">舞台出演</a></li>
+          <li><font color="#0000ff">&#9679;</font> <a href="photos.html">写真集</a></li>
+          <li><font color="#3333aa">&#9679;</font> <a href="books.html">出版本</a></li>
+          <li><font color="#cc00cc">&#9679;</font> <a href="admin.html">管理者</a></li>
+          <li><font color="#ff0000">&#9679;</font> <a href="english.html">English</a></li>
+        </ul>
+      </td>
+
+  <!-- ===== 右本文(プロフィール表) ===== -->
+  <td class="main" align="center">
+
+    <!-- ページ名 -->
+    <h2 class="page-title">ここにプロフィールのページ名</h2>
+
+    <!-- プロフィール表(左=項目名 class="k"、右=内容)。項目を増やすときは <tr>〜</tr> をコピーする -->
+    <table class="prof jp">
+    <tr>
+      <td class="k">本名</td>
+      <td>ここに名前(よみがな)</td>
+    </tr>
+    <tr>
+      <td class="k">生年月日</td>
+      <td>ここに生年月日</td>
+    </tr>
+    <tr>
+      <td class="k">血液型</td>
+      <td>ここに記入</td>
+    </tr>
+    <tr>
+      <td class="k">出身地</td>
+      <td>ここに記入</td>
+    </tr>
+    <tr>
+      <td class="k">学歴</td>
+      <td>ここに記入</td>
+    </tr>
+    <tr>
+      <td class="k">サイズ</td>
+      <td>ここに身長・体重など</td>
+    </tr>
+    <tr>
+      <td class="k">趣味</td>
+      <td>ここに記入</td>
+    </tr>
+    <!-- 複数行の項目:改行は <br>、リンクは <a> で貼る -->
+    <tr>
+      <td class="k">経歴</td>
+      <td>
+        ここに経歴を1行ずつ記入<br>
+        ここに経歴を1行ずつ記入<br>
+        ここに経歴を1行ずつ記入(<a href="#">リンク付きの文字</a>)
+      </td>
+    </tr>
+    <tr>
+      <td class="k">受賞歴</td>
+      <td>
+        ・ここに受賞歴を1行ずつ記入<br>
+        ・ここに受賞歴を1行ずつ記入<br>
+        ・ここに受賞歴を1行ずつ記入
+      </td>
+    </tr>
+    </table>
+
+    <br>
+    <!-- 区切り線(幅700px・中央寄せ) -->
+    <hr class="sep">
+    <!-- トップページへ戻るリンク -->
+    <p class="back"><a href="index.html">トップへ戻る</a></p>
+
+  </td>
+</tr>
+</table>
+
+</body>
+</html>

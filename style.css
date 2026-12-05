@@ -1,0 +1,182 @@
+/* ==========================================================
+   style.css:全ページ共通のデザイン
+   読む順番:①全体 → ②レイアウト → ③左メニュー → ④トップ → ⑤下層ページ → ⑥英語ページ
+   ========================================================== */
+
+
+/* ===== ① 全体の基本設定 ===== */
+
+/* ページ全体の高さを画面いっぱいにして、余白をなくす(左メニューを下まで伸ばすため) */
+html, body { height: 100%; margin: 0; padding: 0; }
+
+/* 文字の種類・大きさ・色・背景色 */
+body {
+  font-family: "MS PGothic", "Meiryo", "Hiragino Kaku Gothic ProN", sans-serif;
+  font-size: 15px;
+  color: #000;
+  background: #fff;
+}
+
+/* リンクの色:未訪問は青、訪問済みは紫(昔ながらの標準色) */
+a:link    { color: #0000ee; }
+a:visited { color: #551a8b; }
+
+/* 画像の枠線をなくす */
+img { border: 0; }
+
+/* 区切り線:細い灰色の線 */
+hr { border: 0; border-top: 1px solid #888; margin: 0 0 14px 0; }
+
+
+/* ===== ② 全体レイアウト(左メニュー + 右本文) ===== */
+
+/* 全体を包む表。画面の幅・高さいっぱいに広げる */
+table.layout { width: 100%; height: 100%; border-collapse: collapse; }
+
+/* 左メニューの列:薄い紫の背景+右側に灰色の縦線 */
+td.menu {
+  width: 213px;
+  background: #eeeeff;
+  border-right: 3px solid #808080;
+  vertical-align: top;
+  padding: 0;
+}
+
+/* 右本文の列:透かし文字の背景を敷き詰める */
+td.main {
+  vertical-align: top;
+  padding: 0 30px 40px 30px;
+  background-color: #fff;
+  /* 透かし文字は SVG 画像を横400px・縦100pxで繰り返している。
+     文字を変えるときは「YOUR NAME」の部分を書き換える */
+  background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='100'%3E%3Ctext x='10' y='70' font-size='56' font-style='italic' font-family='Brush Script MT,Segoe Script,cursive,serif' fill='%23b9ecd0'%3ETAMURA ISSA%3C/text%3E%3C/svg%3E");
+}
+
+/* class="main plain-bg" と書いたページは、透かしなしの無地(薄い紫)にする */
+td.main.plain-bg { background-image: none; background-color: #f0f0ff; }
+
+
+/* ===== ③ 左メニュー ===== */
+
+/* 箇条書きの「・」を消して、上と左に余白をとる */
+ul.nav { list-style: none; margin: 0; padding: 50px 0 0 10px; }
+
+/* 項目どうしの間隔と文字サイズ */
+ul.nav li { margin: 0 0 32px 0; font-size: 16px; }
+
+
+/* ===== ④ トップページ(index.html) ===== */
+
+/* ページ上部の大見出し(サイト名) */
+h1 { text-align: center; font-size: 32px; margin: 40px 0 40px 0; }
+
+/* 「★★★ 最新情報 ★★★」の見出し */
+.top-info { text-align: center; font-size: 15px; margin: 0 0 20px 0; }
+
+/* 本文を左右2列に分ける表 */
+table.inner { border-collapse: collapse; }
+
+/* 左列:画像・プロフィール・連絡先(幅380px) */
+td.left  { width: 380px; vertical-align: top; padding: 0 20px 0 30px; }
+
+/* 右列:最新情報 */
+td.right { vertical-align: top; padding-left: 20px; }
+
+/* 画像:幅350px、下に余白(列からはみ出さないよう max-width も指定) */
+td.left img { display: block; width: 350px; max-width: 100%; margin: 0 0 30px 0; }
+
+/* プロフィール文・連絡先・所属の文字ブロック(行間と左余白) */
+.profile { margin: 0 0 0 22px; line-height: 1.8; }
+.contact { margin: 40px 0 0 4px; line-height: 1.6; }
+.affil   { margin: 24px 0 0 4px; line-height: 1.6; }
+
+/* 最新情報:カテゴリ名(太字・小さめ) */
+.cat { font-weight: bold; font-size: 14px; margin: 14px 0 8px 4px; }
+
+/* 最新情報:お知らせ1件分(左に余白をあけて字下げ・太字) */
+.item { margin: 0 0 22px 76px; font-weight: bold; line-height: 1.5; }
+
+/* 「New!」の赤字 */
+.new { color: #ff0000; font-weight: bold; }
+
+/* 注意書きのブロック(太字) */
+.notice { font-weight: bold; line-height: 1.6; margin: 24px 0 0 0; }
+
+/* 赤字の注意文(「無関係」の一文など) */
+.warn { color: #ff0000; }
+
+/* 区切り線の上に余白を足す */
+.hr-gap { margin-top: 40px; }
+
+
+/* ===== ⑤ 下層ページ(一覧・運営者など) ===== */
+
+/* ページ名の見出し */
+h2.page-title { text-align: center; font-size: 24px; margin: 40px 0 30px 0; }
+
+/* セクションの見出し(stage.html など、1ページに複数の表があるとき) */
+h2.section-title { text-align: center; font-size: 22px; margin: 20px 0 16px 0; }
+
+/* 一覧表:幅700px・中央寄せ・罫線あり・太字 */
+table.list { width: 700px; border-collapse: collapse; margin: 0 auto 8px auto; }
+table.list td {
+  border: 1px solid #808080;
+  padding: 3px 6px;
+  font-weight: bold;
+  text-align: left;
+  vertical-align: top;
+}
+
+/* 3列の幅の割合(日付 32% / タイトル 46% / 備考 22%) */
+table.list td.c1 { width: 32%; }
+table.list td.c2 { width: 46%; }
+table.list td.c3 { width: 22%; }
+
+/* 2列版(class="list two"):年月 30% / タイトル 70% */
+table.list.two td.c1 { width: 30%; }
+table.list.two td.c2 { width: 70%; }
+
+/* 分類+リンク版(class="list cat"):分類 15% / タイトル 85% */
+table.list.cat td.c1 { width: 15%; }
+table.list.cat td.c2 { width: 85%; }
+
+/* 1列版(class="list one"):表の幅を600pxにする */
+table.list.one { width: 600px; }
+
+/* 文章ブロック用の表:幅700px・中央寄せ(罫線なし) */
+table.wide { width: 700px; border-collapse: collapse; margin: 0 auto; }
+
+/* 文章ブロックの中身:左寄せ・行間を広めに */
+td.text { text-align: left; line-height: 1.8; }
+
+/* ページ内の区切り線:最大幅700px・中央寄せ */
+hr.sep { width: 100%; max-width: 700px; margin: 24px auto 0 auto; }
+
+/* 「トップへ戻る」リンクの段落:中央寄せ */
+p.back { text-align: center; }
+
+
+/* ===== ⑥ 英語ページ(english.html) ===== */
+
+/* 中央寄せの段落(画像や小見出し) */
+p.center { text-align: center; }
+
+/* Profile の表:中央寄せ。左列(class="k")は右に余白をとり、折り返さない */
+table.prof { margin: 0 auto 10px auto; border-collapse: collapse; }
+table.prof td { padding: 6px 8px; text-align: left; vertical-align: top; }
+table.prof td.k { padding-right: 24px; white-space: nowrap; }
+
+/* Filmography の表:2列を半分ずつ(class="list half") */
+table.list.half td.c1 { width: 50%; }
+table.list.half td.c2 { width: 50%; }
+
+/* 年の見出し行:薄い灰色の背景 */
+table.list td.year { background: #f4f4f4; }
+
+
+/* ===== ⑦ プロフィールページ(profile.html) ===== */
+
+/* 日本語プロフィール表(class="prof jp"):幅752px、項目名の列は120px、行ごとに余白を広めにとる */
+table.prof.jp { width: 752px; }
+table.prof.jp td { padding: 10px 8px; line-height: 1.7; }
+table.prof.jp td.k { width: 120px; padding-right: 8px; }

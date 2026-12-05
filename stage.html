@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<!-- ページの種類の宣言(HTML5) -->
+<html lang="ja">
+<head>
+<!-- 文字コード:日本語が文字化けしないよう UTF-8 を指定 -->
+<meta charset="UTF-8">
+<!-- ブラウザのタブに表示されるページ名 -->
+<title>ここにページ名 | ここにサイト名</title>
+<!-- 見た目(色・余白・文字サイズ)はすべて style.css にまとめてある -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- stage.html:メニュー3の一覧ページ(複数セクション) -->
+
+<!-- ===== 全体レイアウト:左にメニュー、右に本文の2列(表を使った昔ながらの作り方) ===== -->
+<table class="layout">
+<tr>
+
+  <!-- ===== 左メニュー(全ページ共通)=====
+       名前やリンク先を変えるときは、全ページの同じ場所を同じ内容に書き換えること。
+       ● の色(font color)は項目ごとの目印、リンク先は href で指定する -->
+       <td class="menu">
+        <ul class="nav">
+          <li><font color="#333333">&#9679;</font> <a href="index.html">トップ</a></li>
+          <li><font color="#00cc00">&#9679;</font> <a href="works.html">映画出演</a></li>
+          <li><font color="#00ffff">&#9679;</font> <a href="tv.html">ドラマ出演</a></li>
+          <li><font color="#0099ff">&#9679;</font> <a href="stage.html">舞台出演</a></li>
+          <li><font color="#0000ff">&#9679;</font> <a href="photos.html">写真集</a></li>
+          <li><font color="#3333aa">&#9679;</font> <a href="books.html">出版本</a></li>
+          <li><font color="#cc00cc">&#9679;</font> <a href="admin.html">管理者</a></li>
+          <li><font color="#ff0000">&#9679;</font> <a href="english.html">English</a></li>
+        </ul>
+      </td>
+
+  <!-- ===== 右本文(メニュー3の一覧ページ(複数セクション)) ===== -->
+  <td class="main" align="center">
+
+    <!-- ページ名 -->
+    <h2 class="page-title">ここにページ名(複数の項目をまとめるページ)</h2>
+
+    <!-- ===== セクション名1:区切り線 → 見出し → 3列の表 の繰り返しが1セクション ===== -->
+    <hr class="sep">
+    <h2 class="section-title">セクション名1</h2>
+    <table class="list">
+    <tr>
+      <td class="c1">2026年9月</td>
+      <td class="c2"><a href="#">タイトル1</a><br>サブタイトルや補足</td>
+      <td class="c3">2026年9月1日〜9月10日</td>
+    </tr>
+    <tr>
+      <td class="c1">2025年2月</td>
+      <td class="c2">タイトル2<br>サブタイトルや補足</td>
+      <td class="c3">2025年2月1日〜2月20日</td>
+    </tr>
+    <tr>
+      <td class="c1">2024年6月</td>
+      <td class="c2">タイトル3</td>
+      <td class="c3">ここに場所など</td>
+    </tr>
+    </table>
+
+    <!-- ===== セクション名2:区切り線 → 見出し → 3列の表 の繰り返しが1セクション ===== -->
+    <hr class="sep">
+    <h2 class="section-title">セクション名2</h2>
+    <table class="list">
+    <tr>
+      <td class="c1">2023年11月</td>
+      <td class="c2"><a href="#">タイトル4</a></td>
+      <td class="c3">ここに備考</td>
+    </tr>
+    <tr>
+      <td class="c1">2022年4月〜9月</td>
+      <td class="c2">タイトル5</td>
+      <td class="c3">ここに備考</td>
+    </tr>
+    </table>
+
+    <!-- ===== セクション名3:区切り線 → 見出し → 3列の表 の繰り返しが1セクション ===== -->
+    <hr class="sep">
+    <h2 class="section-title">セクション名3</h2>
+    <table class="list">
+    <tr>
+      <td class="c1">2021年6月</td>
+      <td class="c2">タイトル6<br>サブタイトルや補足</td>
+      <td class="c3">ここに備考</td>
+    </tr>
+    <tr>
+      <td class="c1">2020年1月</td>
+      <td class="c2">タイトル7</td>
+      <td class="c3">ここに備考</td>
+    </tr>
+    </table>
+
+    <!-- 最後の区切り線と戻るリンク -->
+    <hr class="sep">
+    <p class="back"><a href="index.html">トップへ戻る</a></p>
+
+  </td>
+</tr>
+</table>
+
+</body>
+</html>
